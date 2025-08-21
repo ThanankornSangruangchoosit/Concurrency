@@ -15,7 +15,7 @@ public class BankTest {
         }
         // สร้างคนถอน
         for (int i = 0; i <NUM_WITHDRAWER; i++) {
-            Thread x = new Thread(new Depositor(a, VALUE, ROUND));
+            Thread x = new Thread(new Withdrawer(a, VALUE, ROUND));
             t.add(x);
         }    
         // สั่งทำงานฝาก
@@ -32,7 +32,7 @@ public class BankTest {
             System.out.println(e);
         }
         System.out.println("Expected value : "+((NUM_DEPOSITOR*VALUE*ROUND)-(NUM_WITHDRAWER*VALUE*ROUND)));
-        System.out.println("Real  value : "+a .getBalance());
+        System.out.println("Real  value : "+a.getBalance());
 
     }
 }

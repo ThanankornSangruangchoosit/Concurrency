@@ -9,7 +9,7 @@ public class BankAccount {
         if (balance>=amuont) 
             balance -= amuont ;
     }
-    public synchronized long getBalance(){
+    public long getBalance(){
         return this.balance ;
     }
 }
